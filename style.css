@@ -80,6 +80,15 @@ h3{font-size:19px;margin:0 0 8px;color:var(--ink)}
 .stage .links{font-size:15px}
 .stage .links a{margin-right:16px;text-decoration:none;font-weight:600}
 
+/* table */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--white);box-shadow:var(--shadow)}
+table.vals{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+table.vals th,table.vals td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+table.vals th{background:#eef4f8;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+table.vals tr:last-child td{border-bottom:0}
+table.vals td.ref{color:var(--muted);font-size:13.5px;line-height:1.5}
+.varname{font-weight:700;color:var(--ink)}
+
 /* callout */
 .callout{background:#eef7f6;border:1px solid #c9e7e3;border-radius:12px;padding:18px 20px;color:#14413f}
 .callout strong{color:#0d3331}
